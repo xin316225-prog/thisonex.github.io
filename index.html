@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d070c">
+  <meta name="description" content="20 道题，测你在感情里的清醒与心软。测一测你的渣女指数，娱乐向人格测试。">
+  <meta property="og:title" content="测一测 · 你的渣女指数">
+  <meta property="og:description" content="20 道题，测你在感情里的清醒与心软。">
+  <meta property="og:type" content="website">
+  <title>测一测 · 你的渣女指数</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23120a10'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23ffcf9a' stroke-width='1.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='28' font-family='serif' fill='%23ffcf9a'%3E渣%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-a"></div>
+    <div class="ambient-orb ambient-orb-b"></div>
+    <div class="ambient-noise"></div>
+  </div>
+
+  <div class="app" id="app">
+    <main>
+      <!-- ==================== 01 首页 ==================== -->
+      <section class="view view-landing is-active" id="view-landing" data-view="landing">
+        <header class="landing-nav">
+          <a class="logo" href="#" id="logoHome" aria-label="回到首页">
+            <span class="logo-mark">渣</span>
+            <span class="logo-text">测一测</span>
+          </a>
+          <span class="nav-note">ENTERTAINMENT ONLY</span>
+        </header>
+
+        <div class="hero">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>LOVE PERSONALITY TEST · 20 QUESTIONS</p>
+          <h1 class="hero-title">
+            <span class="hero-title-small">测一测</span>
+            <span class="hero-title-big">你的<em>渣女</em>指数</span>
+          </h1>
+          <p class="lede">你以为你是纯爱战神？<br>可能只是还没遇到，让你想留后路的人。</p>
+        </div>
+
+        <div class="visual-stage" aria-hidden="true">
+          <div class="halo halo-a"></div>
+          <div class="halo halo-b"></div>
+          <div class="score-disc">
+            <div class="score-disc-inner">
+              <span class="score-q">?</span>
+              <span class="score-label">YOUR INDEX</span>
+              <span class="score-sub">20 题 · 5 维</span>
+            </div>
+          </div>
+          <span class="orbit-tag tag-a">边界感</span>
+          <span class="orbit-tag tag-b">心软度</span>
+          <span class="orbit-tag tag-c">清醒值</span>
+          <span class="spark spark-a">✦</span>
+          <span class="spark spark-b">✧</span>
+
+          <div class="float-card">
+            <div class="float-top"><span>SAMPLE / Q.02</span><span class="float-live">凭直觉</span></div>
+            <p>对方越热情，你越容易往后退？</p>
+            <div class="float-options">
+              <span>不像我</span><span>一半一半</span><span class="is-hot">很像我</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-block">
+          <button class="btn btn-primary btn-start" id="startBtn" type="button">
+            <span id="startBtnText">开始测试</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <p class="cta-meta" id="ctaMeta">20 道题 · 约 2 分钟 · 平台下单后凭兑换码解锁</p>
+          <p class="resume-note" id="resumeNote" hidden></p>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature">
+            <span class="feature-no">01</span>
+            <strong>5 维拆解</strong>
+            <small>不是一道玄学题</small>
+          </div>
+          <div class="feature">
+            <span class="feature-no">02</span>
+            <strong>20 道题</strong>
+            <small>每题只要 3 秒</small>
+          </div>
+          <div class="feature">
+            <span class="feature-no">03</span>
+            <strong id="featurePrice">¥0.98</strong>
+            <small id="featureNote">平台价 · 兑换码解锁</small>
+          </div>
+        </div>
+
+        <div class="tier-tease">
+          <p class="tier-tease-label">你可能测出</p>
+          <div class="tier-list">
+            <span>纯爱战神</span><span>心软星人</span><span>人间清醒</span><span>暧昧高手</span><span>顶级玩家</span>
+          </div>
+        </div>
+
+        <footer class="landing-footer">
+          <p id="footerNotice">本页面不直接收款。请在抖音 / 闲鱼下单后，凭卖家发送的兑换码解锁。</p>
+          <p>本测试为娱乐向内容，不构成心理诊断或任何形式的个人评价。</p>
+          <p>请勿用测试结果给他人贴标签。爱没有标准答案，你也是。</p>
+          <p>不要求登录，不收集手机号、身份证；答题记录仅保存在本机浏览器。</p>
+          <span class="footer-brand">ZHANV INDEX / 2026</span>
+        </footer>
+      </section>
+
+      <!-- ==================== 02 答题 ==================== -->
+      <section class="view view-quiz" id="view-quiz" data-view="quiz" hidden>
+        <header class="quiz-top">
+          <button class="icon-btn" id="quizBack" type="button" aria-label="返回上一题">←</button>
+          <div class="quiz-progress">
+            <div class="progress-meta">
+              <span id="qCounter">01 / 20</span>
+              <span>凭第一直觉</span>
+            </div>
+            <div class="segments" id="segments" aria-hidden="true"></div>
+          </div>
+          <button class="icon-btn icon-btn-quiet" id="quizQuit" type="button" aria-label="退出测试">×</button>
+        </header>
+
+        <div class="quiz-body">
+          <div class="q-number" id="qNumber">Q.01</div>
+          <h2 class="q-text" id="qText">题目加载中</h2>
+          <div class="options" id="options" role="radiogroup" aria-labelledby="qText"></div>
+        </div>
+
+        <footer class="quiz-foot">
+          <span class="quiz-hint">没有标准答案，选最像你的那个。</span>
+          <button class="text-btn" id="prevBtn" type="button">上一题</button>
+        </footer>
+      </section>
+
+      <!-- ==================== 03 分析 ==================== -->
+      <section class="view view-analyzing" id="view-analyzing" data-view="analyzing" hidden>
+        <div class="analyzing-wrap">
+          <div class="analyzing-orb" aria-hidden="true">
+            <span class="analyzing-ring"></span>
+            <span class="analyzing-core">渣</span>
+          </div>
+          <p class="eyebrow">ANALYSING YOUR ANSWERS</p>
+          <h2>正在生成你的<br><em>恋爱人格报告</em></h2>
+          <p class="analyze-step" id="analyzeStep">读取你的 20 个选择…</p>
+          <div class="analyze-bar"><i id="analyzeBar"></i></div>
+          <p class="analyze-note">别退出，答案马上揭晓</p>
+        </div>
+      </section>
+
+      <!-- ==================== 04 结果 ==================== -->
+      <section class="view view-result" id="view-result" data-view="result" hidden>
+        <header class="result-top">
+          <button class="icon-btn" id="resultBack" type="button" aria-label="返回首页">←</button>
+          <span class="result-top-label">YOUR LOVE REPORT</span>
+          <button class="icon-btn" id="shareBtn" type="button" aria-label="分享">↗</button>
+        </header>
+
+        <div id="resultHero"></div>
+        <div id="reportLocked"></div>
+        <div id="fullReport" class="full-report" hidden></div>
+
+        <footer class="result-footer">
+          <p>娱乐向测试 · 结果不构成心理诊断或个人评价</p>
+          <p>© 2026 测一测 · 你的渣女指数</p>
+        </footer>
+
+        <div class="sticky-pay" id="stickyPay" hidden>
+          <div class="sticky-price">
+            <small id="stickyLabel">完整报告</small>
+            <strong><span id="stickyCurrency">¥</span><b id="stickyPrice">0.98</b></strong>
+          </div>
+          <button class="btn btn-primary" id="unlockBtn" type="button"><span id="unlockBtnText">解锁完整报告</span> <span class="btn-arrow">→</span></button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== 支付弹层 ==================== -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+  <section class="pay-sheet" id="paySheet" role="dialog" aria-modal="true" aria-labelledby="payTitle" hidden>
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <button class="sheet-close" id="payClose" type="button" aria-label="关闭">×</button>
+    <p class="sheet-kicker">ONE-TIME UNLOCK</p>
+    <h2 class="sheet-title" id="payTitle">解锁你的完整报告</h2>
+    <p class="sheet-sub">一次付费，永久查看；不自动续费。</p>
+
+    <div class="price-row">
+      <span class="price-currency">¥</span>
+      <strong class="price-number" id="sheetPrice">0.98</strong>
+      <span class="price-unit">/ 份</span>
+    </div>
+
+    <ul class="benefits">
+      <li><span>01</span>五维深度拆解，看到分数背后的原因</li>
+      <li><span>02</span>3 个高光 + 3 个雷区，句句说到点上</li>
+      <li><span>03</span>专属恋爱处方与“最容易栽在谁手里”</li>
+      <li><span>04</span>可保存的分享海报，发给闺蜜一起测</li>
+    </ul>
+
+    <div class="pay-method-list" id="payMethodList" role="radiogroup" aria-label="选择支付方式">
+      <button class="pay-method is-active" type="button" data-pay-method="wechat" role="radio" aria-checked="true">
+        <span class="method-icon method-wechat" aria-hidden="true">微</span>
+        <span class="pay-method-copy"><strong>微信支付</strong><small>跳转微信完成支付</small></span>
+        <span class="radio is-on" aria-hidden="true"></span>
+      </button>
+      <button class="pay-method" type="button" data-pay-method="alipay" role="radio" aria-checked="false">
+        <span class="method-icon method-alipay" aria-hidden="true">支</span>
+        <span class="pay-method-copy"><strong>支付宝</strong><small>跳转支付宝完成支付</small></span>
+        <span class="radio" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p class="pay-channel-note">站外 H5 支付；若从抖音/闲鱼下单，请使用下方兑换码。</p>
+
+    <button class="btn btn-primary btn-pay" id="payConfirm" type="button">
+      <span id="payConfirmText">确认支付 ¥0.98</span>
+      <span class="btn-arrow" id="payArrow">→</span>
+    </button>
+    <p class="pay-legal">支付即表示同意《虚拟内容购买须知》。未成年人请在监护人同意后购买。</p>
+    <p class="demo-note" id="demoNote" hidden>当前为交互演示，点击后模拟支付，不会产生真实扣款。</p>
+    <button class="redeem-link" type="button" data-action="redeem">已购买？输入兑换码解锁</button>
+  </section>
+
+  <!-- ==================== 兑换码弹层 ==================== -->
+  <div class="redeem-modal" id="redeemModal" role="dialog" aria-modal="true" aria-labelledby="redeemTitle" hidden>
+    <div class="redeem-panel">
+      <div class="poster-head">
+        <div><span class="sheet-kicker">REDEEM CODE</span><h2 id="redeemTitle">输入兑换码</h2></div>
+        <button class="sheet-close" id="redeemClose" type="button" aria-label="关闭">×</button>
+      </div>
+      <p class="redeem-intro" id="redeemIntro">在抖音 / 闲鱼下单后，卖家会发给你一串兑换码。</p>
+      <label class="redeem-label" for="redeemInput">兑换码</label>
+      <input class="redeem-input" id="redeemInput" type="text" inputmode="text" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="32" placeholder="ZV-XXXX-XXXX">
+      <p class="redeem-error" id="redeemError" hidden></p>
+      <button class="btn btn-primary" id="redeemConfirm" type="button">解锁完整报告</button>
+      <p class="redeem-note" id="redeemDemoNote" hidden>演示码：ZV-DEMO-8888</p>
+      <p class="redeem-note">兑换码一码一用；遇到问题请回到下单平台联系卖家。</p>
+    </div>
+  </div>
+
+  <!-- ==================== 海报弹层 ==================== -->
+  <div class="poster-modal" id="posterModal" role="dialog" aria-modal="true" aria-label="保存分享海报" hidden>
+    <div class="poster-panel">
+      <div class="poster-head">
+        <div><span class="sheet-kicker">SHARE CARD</span><h2>你的专属海报</h2></div>
+        <button class="sheet-close" id="posterClose" type="button" aria-label="关闭">×</button>
+      </div>
+      <p class="poster-tip">长按图片保存到相册，或点下方按钮下载。</p>
+      <div class="poster-image-wrap">
+        <img id="posterImage" alt="你的渣女指数分享海报">
+      </div>
+      <a class="btn btn-primary btn-download" id="downloadPoster" download="我的渣女指数.png">下载海报</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>window.ZHANV_BUILD = "free";</script>
+  <script src="test-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
